@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilya Tatlıma 🌸</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #181825, #11111b);
+            color: #cdd6f4;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(30, 30, 46, 0.85);
+            padding: 35px 25px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(243, 139, 168, 0.2);
+            backdrop-filter: blur(12px);
+            max-width: 380px;
+            width: 90%;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .flower {
+            font-size: 85px;
+            cursor: pointer;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: inline-block;
+            animation: float 4s ease-in-out infinite;
+            filter: drop-shadow(0 0 10px rgba(249, 226, 175, 0.5));
+        }
+
+        .flower:hover {
+            transform: scale(1.25) rotate(20deg);
+        }
+
+        h1 {
+            color: #f38ba8;
+            font-size: 26px;
+            margin-top: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        p {
+            color: #a6adc8;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .secret-message {
+            display: none;
+            margin-top: 25px;
+            padding: 18px;
+            background: rgba(243, 139, 168, 0.15);
+            border-left: 4px solid #f38ba8;
+            border-radius: 8px;
+            color: #f5e0dc;
+            font-size: 16px;
+            font-style: italic;
+            line-height: 1.6;
+            animation: slideDown 0.6s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="flower" id="flowerBtn">💛</div>
+        
+        <h1>Vanilya Tatlıma... 🌸</h1>
+        <p>Valorant'a küçük bir ara verip sakinleşmek için yukarıdaki çiçeğe dokunman gerekiyormuş...</p>
+        
+        <div class="secret-message" id="message">
+            "Bahçede bir ton çiçek var, hepsi de çok güzel... Ama sorun şu ki, seninle tanıştığımdan beri benim gözüm senden başka hiçbir güzelliği ayırt edemiyor artık. Sen varken diğerleri sadece arka plan detayı kalıyor. ✨"
+        </div>
+    </div>
+
+    <script>
+        const flower = document.getElementById('flowerBtn');
+        const message = document.getElementById('message');
+
+        flower.addEventListener('click', () => {
+            if (message.style.display === 'block') {
+                message.style.display = 'none';
+            } else {
+                message.style.display = 'block';
+                // Konsola gizli OwO şakası :)
+                console.log("owo cash gemini_ai 50000");
+            }
+        });
+    </script>
+</body>
+</html>
